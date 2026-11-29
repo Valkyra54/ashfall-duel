@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ASHFALL DUEL — a two-player fighting game: Vesper versus Cinder on a lantern-lit rooftop. Best of three rounds, 60 seconds a round.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%231a1440'/%3E%3Ccircle cx='8' cy='8' r='5' fill='%23ffb347'/%3E%3C/svg%3E">
+<title>ASHFALL DUEL — a two-player fighting game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #14101c; color: #f5ead6; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; text-align: center; }
+  h1 { font-size: 20px; letter-spacing: 0.12em; margin: 14px 0 6px; }
+  canvas { display: block; margin: 0 auto; width: min(1280px, 100vw); height: auto; background: #1a1440; }
+  p.controls { font-size: 14px; color: #a89a86; margin: 10px 12px 4px; line-height: 1.6; }
+  p.controls b { color: #f5ead6; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+</style>
+</head>
+<body>
+<h1>ASHFALL DUEL</h1>
+<canvas id="game" width="1280" height="720"></canvas>
+<p class="controls"><b>P1 (Vesper):</b> A / D move &middot; W jump &middot; S block &middot; F jab &middot; G heavy (Chain Lash) &middot; H special (Whirlwind Chain) &middot; V dash &middot; S+G low (Low Sweep)<br>
+<b>P2 (Cinder):</b> &larr; / &rarr; move &middot; &uarr; jump &middot; &darr; block &middot; J jab &middot; K heavy (Overhead Slam) &middot; L special (Forge Burst) &middot; M dash &middot; &darr;+K low (Shoulder Charge)<br>
+Enter to start &middot; P / Esc to pause &middot; N to mute &middot; best of three rounds, 60 seconds a round</p>
+<p id="status" aria-live="polite">Ashfall Duel. Press Enter or click to start.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
